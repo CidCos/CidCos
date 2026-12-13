@@ -6,8 +6,7 @@ I build data and ML systems end to end, from messy inputs and validation pipelin
 
 - 🎓 Final year of Business Analytics at Universidad Autónoma de Madrid · Erasmus at KU Leuven (2026–27)
 - 🥈 2nd place, Accenture AI Mavericks Hackathon (2025)
-- 📣 Founder of [Datogami](https://www.instagram.com/datogami): data science explained simply, 38K+ followers
-- 🔎 Looking for internships in data engineering, data science or ML engineering · Madrid, from February 2027
+- 🚀 Starting a data engineering internship in Madrid in February 2027
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ivan--cid--costa-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivan-cid-costa)
 
