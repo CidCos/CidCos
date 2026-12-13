@@ -27,9 +27,9 @@ I build data and ML systems end to end, from messy inputs and validation pipelin
 
 ## 🛠️ Tech stack
 
-**Data & analytics:** Python · SQL · pandas · R · Tableau · Excel · *learning Databricks*
-**ML & AI:** scikit-learn · XGBoost · PyTorch · Reinforcement Learning · LangGraph / LangChain · RAG · NLP · OCR
-**Engineering & MLOps:** FastAPI · Pydantic · pytest · MLflow · Weights & Biases · Docker · Git / GitHub · Streamlit
+- **Data & analytics:** Python · SQL · pandas · R · Tableau · Excel · *learning Databricks*
+- **ML & AI:** scikit-learn · XGBoost · PyTorch · Reinforcement Learning · LangGraph / LangChain · RAG · NLP · OCR
+- **Engineering & MLOps:** FastAPI · Pydantic · pytest · MLflow · Weights & Biases · Docker · Git / GitHub · Streamlit
 
 ## 🌍 Languages
 Spanish (native) · English (C1, Cambridge Advanced) · French (basic)
